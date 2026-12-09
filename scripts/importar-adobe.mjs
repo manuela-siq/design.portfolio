@@ -13,12 +13,13 @@ const IMG_DIR = path.join(ROOT, 'public', 'images');
 const SITE_ADOBE = 'https://manusiqueira.myportfolio.com';
 const lerJSON = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 const salvarJSON = (f, o) => fs.writeFileSync(f, JSON.stringify(o, null, 2) + '\n');
+const NAVEGADOR = { 'user-agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36', accept: 'text/html,application/xhtml+xml,image/avif,image/webp,*/*;q=0.8', 'accept-language': 'pt-BR,pt;q=0.9,en;q=0.8' };
 const espera = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function baixarTexto(url) {
   for (let t = 1; t <= 3; t++) {
     try {
-      const r = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0 (importador do portfolio)' } });
+      const r = await fetch(url, { headers: NAVEGADOR });
       if (!r.ok) throw new Error('HTTP ' + r.status);
       return await r.text();
     } catch (e) {
@@ -31,7 +32,7 @@ async function baixarTexto(url) {
 async function baixarArquivo(url, destino) {
   for (let t = 1; t <= 3; t++) {
     try {
-      const r = await fetch(url);
+      const r = await fetch(url, { headers: NAVEGADOR });
       if (!r.ok) throw new Error('HTTP ' + r.status);
       fs.mkdirSync(path.dirname(destino), { recursive: true });
       fs.writeFileSync(destino, Buffer.from(await r.arrayBuffer()));
@@ -149,4 +150,4 @@ for (const a of lidas) {
   salvarJSON(a.arq, d);
 }
 console.log(`\nPronto: ${totalImgs} imagens baixadas para public/images.`);
-if (lidas.length < alvos.length) process.exitCode = 1;
+if (!lidas.length) process.exitCode = 1; // só falha se nenhuma página abriu
