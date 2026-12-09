@@ -226,12 +226,12 @@ section, .proj-cabeca, .galeria { padding-inline: var(--m); }
 .livro.fechado-fim { transform: translateX(calc(var(--w) * .5)); }
 .folha { position: absolute; top: 0; left: 50%; width: var(--w); height: 100%; transform-origin: left center; transform-style: preserve-3d; transition: transform .9s cubic-bezier(.3,.7,.2,1); cursor: grab; }
 .folha.arrastando { transition: none; cursor: grabbing; }
-.folha .lado { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; overflow: hidden; background: #fbf8f1; }
+.folha .lado { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; overflow: hidden; background: #fff; }
 .folha .verso { transform: rotateY(180deg); }
 .folha .frente { box-shadow: inset 16px 0 24px -16px rgba(0,0,0,.3); }
 .folha .verso { box-shadow: inset -16px 0 24px -16px rgba(0,0,0,.3); }
 .folha .lado::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, rgba(0,0,0,var(--sombra, 0)), transparent 60%); }
-.lado img { width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+.lado img { width: 100%; height: 100%; object-fit: contain; pointer-events: none; }
 .pagina-vazia { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--serif); font-style: italic; font-size: 40px; color: #8a8173; }
 .livro-sombra { position: absolute; top: 0; bottom: 0; box-shadow: 0 30px 50px -30px rgba(0,0,0,.5); pointer-events: none; }
 .seta { width: 48px; height: 48px; border-radius: 50%; border: 1px solid currentColor; background: var(--bg); cursor: pointer; font-size: 18px; transition: background .2s, color .2s; }

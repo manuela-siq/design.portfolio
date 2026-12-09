@@ -10,8 +10,14 @@
   "ordem": 60,
   "resumo": "",
   "texto": "",
-  "capa": "",
-  "imagens": [],
+  "capa": "/images/projetos/mh-studios-travel-goodies/01.jpg",
+  "imagens": [
+    "/images/projetos/mh-studios-travel-goodies/01.jpg",
+    "/images/projetos/mh-studios-travel-goodies/02.jpg",
+    "/images/projetos/mh-studios-travel-goodies/03.jpg",
+    "/images/projetos/mh-studios-travel-goodies/04.jpg",
+    "/images/projetos/mh-studios-travel-goodies/05.jpg"
+  ],
   "adobeUrl": "https://manusiqueira.myportfolio.com/travel-goodies-mhstudios",
   "publicado": true,
   "resumoIngles": "",

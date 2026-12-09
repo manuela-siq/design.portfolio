@@ -10,8 +10,14 @@
   "ordem": 100,
   "resumo": "",
   "texto": "",
-  "capa": "",
-  "imagens": [],
+  "capa": "/images/projetos/mh-studios-natal-nos-tropicos/01.jpg",
+  "imagens": [
+    "/images/projetos/mh-studios-natal-nos-tropicos/01.jpg",
+    "/images/projetos/mh-studios-natal-nos-tropicos/02.jpg",
+    "/images/projetos/mh-studios-natal-nos-tropicos/03.jpg",
+    "/images/projetos/mh-studios-natal-nos-tropicos/04.jpg",
+    "/images/projetos/mh-studios-natal-nos-tropicos/05.jpg"
+  ],
   "adobeUrl": "https://manusiqueira.myportfolio.com/natal-nos-tropicos-mhstudios-1",
   "publicado": true,
   "resumoIngles": "",

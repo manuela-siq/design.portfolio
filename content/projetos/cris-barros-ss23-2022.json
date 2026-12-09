@@ -10,8 +10,15 @@
   "ordem": 140,
   "resumo": "",
   "texto": "",
-  "capa": "",
-  "imagens": [],
+  "capa": "/images/projetos/cris-barros-ss23-2022/01.jpg",
+  "imagens": [
+    "/images/projetos/cris-barros-ss23-2022/01.jpg",
+    "/images/projetos/cris-barros-ss23-2022/02.jpg",
+    "/images/projetos/cris-barros-ss23-2022/03.jpg",
+    "/images/projetos/cris-barros-ss23-2022/04.jpg",
+    "/images/projetos/cris-barros-ss23-2022/05.jpg",
+    "/images/projetos/cris-barros-ss23-2022/06.jpg"
+  ],
   "adobeUrl": "https://manusiqueira.myportfolio.com/cris-barros-ss23",
   "publicado": true,
   "resumoIngles": "",

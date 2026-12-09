@@ -10,8 +10,15 @@
   "ordem": 230,
   "resumo": "",
   "texto": "",
-  "capa": "",
-  "imagens": [],
+  "capa": "/images/projetos/wedding-nd/01.jpg",
+  "imagens": [
+    "/images/projetos/wedding-nd/01.jpg",
+    "/images/projetos/wedding-nd/02.jpg",
+    "/images/projetos/wedding-nd/03.jpg",
+    "/images/projetos/wedding-nd/04.jpg",
+    "/images/projetos/wedding-nd/05.jpg",
+    "/images/projetos/wedding-nd/06.jpg"
+  ],
   "adobeUrl": "https://manusiqueira.myportfolio.com/wedding-nd",
   "publicado": true,
   "resumoIngles": "",

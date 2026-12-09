@@ -10,8 +10,15 @@
   "ordem": 40,
   "resumo": "",
   "texto": "Projeto exclusivo desenvolvido para uma marca especial, pela MHSTUDIOS.",
-  "capa": "",
-  "imagens": [],
+  "capa": "/images/projetos/special-xmas/05.jpg",
+  "imagens": [
+    "/images/projetos/special-xmas/01.jpg",
+    "/images/projetos/special-xmas/02.jpg",
+    "/images/projetos/special-xmas/03.jpg",
+    "/images/projetos/special-xmas/04.jpg",
+    "/images/projetos/special-xmas/05.jpg",
+    "/images/projetos/special-xmas/06.jpg"
+  ],
   "adobeUrl": "https://manusiqueira.myportfolio.com/special-xmas",
   "publicado": true,
   "resumoIngles": "",

@@ -10,8 +10,13 @@
   "ordem": 80,
   "resumo": "",
   "texto": "",
-  "capa": "",
-  "imagens": [],
+  "capa": "/images/projetos/mh-studios-dia-dos-namorados/01.jpg",
+  "imagens": [
+    "/images/projetos/mh-studios-dia-dos-namorados/01.jpg",
+    "/images/projetos/mh-studios-dia-dos-namorados/02.jpg",
+    "/images/projetos/mh-studios-dia-dos-namorados/03.jpg",
+    "/images/projetos/mh-studios-dia-dos-namorados/04.jpg"
+  ],
   "adobeUrl": "https://manusiqueira.myportfolio.com/dia-dos-namorados-mhstudios",
   "publicado": true,
   "resumoIngles": "",

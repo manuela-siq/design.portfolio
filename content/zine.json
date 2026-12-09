@@ -2,8 +2,15 @@
   "titulo": "Zine",
   "texto": "Projeto autoral publicado em 2018.",
   "cor": "rosa-antigo",
-  "paginas": [],
+  "paginas": [
+    "/images/zine/01.jpg",
+    "/images/zine/02.jpg",
+    "/images/zine/03.jpg",
+    "/images/zine/04.jpg",
+    "/images/zine/05.jpg",
+    "/images/zine/06.jpg"
+  ],
   "adobeUrl": "https://manusiqueira.myportfolio.com/zine",
   "textoIngles": "Personal project, published in 2018.",
-  "proporcao": 1.3
+  "proporcao": 1.4
 }

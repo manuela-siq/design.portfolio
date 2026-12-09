@@ -10,8 +10,13 @@
   "ordem": 70,
   "resumo": "",
   "texto": "",
-  "capa": "",
-  "imagens": [],
+  "capa": "/images/projetos/mh-studios-dia-das-maes/01.jpg",
+  "imagens": [
+    "/images/projetos/mh-studios-dia-das-maes/01.jpg",
+    "/images/projetos/mh-studios-dia-das-maes/02.jpg",
+    "/images/projetos/mh-studios-dia-das-maes/03.jpg",
+    "/images/projetos/mh-studios-dia-das-maes/04.jpg"
+  ],
   "adobeUrl": "https://manusiqueira.myportfolio.com/dia-das-maes-mhstudios",
   "publicado": true,
   "resumoIngles": "",
