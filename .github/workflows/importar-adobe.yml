@@ -1,0 +1,21 @@
+name: Importar imagens da Adobe
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  importar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/importar-adobe.mjs
+      - name: Salvar imagens no projeto
+        run: |
+          git config user.name "importador"
+          git config user.email "importador@users.noreply.github.com"
+          git add -A .
+          git diff --cached --quiet || git commit -m "Importa imagens do Adobe Portfolio"
+          git push
