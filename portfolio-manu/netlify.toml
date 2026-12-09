@@ -1,4 +1,0 @@
-# Só é usado se você preferir publicar pelo Netlify em vez do GitHub Pages.
-[build]
-  command = "node build.mjs"
-  publish = "dist"
