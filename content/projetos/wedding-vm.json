@@ -1,30 +1,25 @@
 {
   "titulo": "Wedding V&M",
-  "slug": "wedding-vm",
   "cliente": "Casamento",
   "ano": 2026,
   "categoria": "bespoke",
   "cor": "ameixa",
   "layout": "mosaico",
-  "destaque": true,
+  "destaque": false,
   "ordem": 210,
-  "resumo": "",
-  "texto": "",
-  "capa": "/images/projetos/wedding-vm/01.jpg",
+  "capa": "/images/projetos/wedding-vm/09.jpg",
   "imagens": [
-    "/images/projetos/wedding-vm/01.jpg",
-    "/images/projetos/wedding-vm/02.jpg",
-    "/images/projetos/wedding-vm/03.jpg",
     "/images/projetos/wedding-vm/04.jpg",
     "/images/projetos/wedding-vm/05.jpg",
+    "/images/projetos/wedding-vm/03.jpg",
     "/images/projetos/wedding-vm/06.jpg",
+    "/images/projetos/wedding-vm/02.jpg",
     "/images/projetos/wedding-vm/07.jpg",
     "/images/projetos/wedding-vm/08.jpg",
     "/images/projetos/wedding-vm/09.jpg",
+    "/images/projetos/wedding-vm/01.jpg",
     "/images/projetos/wedding-vm/10.jpg"
   ],
-  "adobeUrl": "https://manusiqueira.myportfolio.com/wedding-vm",
   "publicado": true,
-  "resumoIngles": "",
-  "textoIngles": ""
+  "adobeUrl": "https://manusiqueira.myportfolio.com/wedding-vm"
 }
