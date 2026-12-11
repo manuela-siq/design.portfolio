@@ -1,6 +1,5 @@
 {
   "titulo": "AW22",
-  "slug": "cris-barros-aw22-2022",
   "cliente": "Cris Barros",
   "ano": 2022,
   "categoria": "superficie",
@@ -8,21 +7,17 @@
   "layout": "grade",
   "destaque": false,
   "ordem": 150,
-  "resumo": "",
-  "texto": "",
   "capa": "/images/projetos/cris-barros-aw22-2022/01.jpg",
   "imagens": [
     "/images/projetos/cris-barros-aw22-2022/01.jpg",
     "/images/projetos/cris-barros-aw22-2022/02.jpg",
+    "/images/projetos/cris-barros-aw22-2022/05.jpg",
     "/images/projetos/cris-barros-aw22-2022/03.jpg",
     "/images/projetos/cris-barros-aw22-2022/04.jpg",
-    "/images/projetos/cris-barros-aw22-2022/05.jpg",
-    "/images/projetos/cris-barros-aw22-2022/06.jpg",
     "/images/projetos/cris-barros-aw22-2022/07.jpg",
+    "/images/projetos/cris-barros-aw22-2022/06.jpg",
     "/images/projetos/cris-barros-aw22-2022/08.jpg"
   ],
-  "adobeUrl": "https://manusiqueira.myportfolio.com/cris-barros-aw22",
   "publicado": true,
-  "resumoIngles": "",
-  "textoIngles": ""
+  "adobeUrl": "https://manusiqueira.myportfolio.com/cris-barros-aw22"
 }
