@@ -21,9 +21,17 @@ const projetos = fs.readdirSync(path.join(ROOT, 'content/projetos'))
   .map((p) => ({ ...p, slug: p.slug || slugify(p.titulo) }))
   .sort((a, b) => (a.ordem ?? 999) - (b.ordem ?? 999) || (b.ano ?? 0) - (a.ano ?? 0));
 
-const superficie = projetos.filter((p) => p.categoria !== 'bespoke');
-const bespokes = projetos.filter((p) => p.categoria === 'bespoke');
-const destaques = projetos.filter((p) => p.destaque);
+// ordem escolhida no painel (arrastando), em content/ordem.json; quem não estiver na lista vem depois, pelo número "ordem"
+const ordemArq = path.join(ROOT, 'content', 'ordem.json');
+const ordemPainel = fs.existsSync(ordemArq) ? JSON.parse(fs.readFileSync(ordemArq, 'utf8')) : {};
+const slugDe = (ref = '') => String(ref).split('/').pop().replace(/\.json$/, '');
+function ordenar(lista, refs) {
+  const pos = new Map((refs || []).map((r, i) => [slugDe(r), i]));
+  return [...lista].sort((a, b) => (pos.has(a.slug) ? pos.get(a.slug) : 1e6 + (a.ordem ?? 999)) - (pos.has(b.slug) ? pos.get(b.slug) : 1e6 + (b.ordem ?? 999)));
+}
+const superficie = ordenar(projetos.filter((p) => p.categoria !== 'bespoke'), ordemPainel.trabalhos);
+const bespokes = ordenar(projetos.filter((p) => p.categoria === 'bespoke'), ordemPainel.bespoke);
+const destaques = [...superficie, ...bespokes].filter((p) => p.destaque);
 
 // ---------- textos fixos da interface ----------
 const T = {

@@ -1,0 +1,25 @@
+{
+  "trabalhos": [
+    "content/projetos/colecao-suzani-ad-astra.json",
+    "content/projetos/cris-barros-aw23-2026.json",
+    "content/projetos/cris-barros-ss24-2026.json",
+    "content/projetos/special-xmas.json",
+    "content/projetos/hering-2025.json",
+    "content/projetos/mh-studios-travel-goodies.json",
+    "content/projetos/mh-studios-dia-das-maes.json",
+    "content/projetos/mh-studios-dia-dos-namorados.json",
+    "content/projetos/mh-studios-dia-das-criancas.json",
+    "content/projetos/mh-studios-natal-nos-tropicos.json",
+    "content/projetos/mh-studios-silhuetas-urbanas.json",
+    "content/projetos/cris-barros-ss23-2022.json",
+    "content/projetos/cris-barros-aw22-2022.json",
+    "content/projetos/estudos.json"
+  ],
+  "bespoke": [
+    "content/projetos/wedding-vm.json",
+    "content/projetos/wedding-gf.json",
+    "content/projetos/wedding-nd.json",
+    "content/projetos/wedding-az.json",
+    "content/projetos/wedding-ct.json"
+  ]
+}
