@@ -1,0 +1,170 @@
+media:
+  input: public/images
+  output: /images
+
+content:
+  - name: projetos
+    label: Projetos
+    type: collection
+    path: content/projetos
+    format: json
+    filename: "{primary}.json"
+    view:
+      primary: titulo
+      fields: [titulo, cliente, ano, categoria, destaque, publicado]
+      default:
+        sort: ordem
+        order: asc
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: cliente
+        label: Marca
+        type: string
+      - name: ano
+        label: Ano
+        type: number
+      - name: categoria
+        label: Onde aparece
+        type: select
+        options:
+          values:
+            - { value: superficie, label: "Trabalhos (superfície e produto)" }
+            - { value: bespoke, label: "Bespoke (papelaria)" }
+      - name: cor
+        label: Cor da página
+        type: select
+        options:
+          values: [creme, parede, nevoa, envelope, rosa, rosa-antigo, manteiga, salvia, oliva, cacau, citrico, pessego, mostarda, ameixa, menta, celeste, marinho, coral, ouro, caramelo, musgo, papel-rosa]
+      - name: layout
+        label: Layout das imagens
+        type: select
+        options:
+          values:
+            - { value: grade, label: "Grade (duas colunas)" }
+            - { value: mosaico, label: "Mosaico (uma grande, duas menores)" }
+            - { value: coluna, label: "Coluna (uma imagem por vez, grande)" }
+      - name: destaque
+        label: Aparece na abertura do site?
+        type: boolean
+      - name: ordem
+        label: Ordem (menor aparece primeiro)
+        type: number
+      - name: resumo
+        label: Frase de abertura (opcional)
+        type: text
+      - name: texto
+        label: Texto do projeto (deixe uma linha em branco entre parágrafos)
+        type: text
+      - name: resumoIngles
+        label: Frase de abertura em inglês (opcional)
+        type: text
+      - name: textoIngles
+        label: Texto do projeto em inglês (se ficar vazio, usa o português)
+        type: text
+      - name: capa
+        label: Capa (formato vertical 3:4 fica melhor)
+        type: image
+      - name: imagens
+        label: Imagens
+        type: image
+        list: true
+      - name: publicado
+        label: Publicado (desmarque para esconder)
+        type: boolean
+        default: true
+      - name: adobeUrl
+        label: Endereço antigo na Adobe (usado só pelo importador)
+        type: string
+
+  - name: site
+    label: Configurações gerais
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - { name: nome, label: Nome, type: string }
+      - { name: chamada, label: Frase da abertura, type: string }
+      - { name: chamadaIngles, label: Frase da abertura (inglês), type: string }
+      - { name: tagline, label: Linha fina do topo e do rodapé, type: string }
+      - { name: taglineIngles, label: Linha fina (inglês), type: string }
+      - { name: descricao, label: Descrição para o Google, type: text }
+      - { name: descricaoIngles, label: Descrição para o Google (inglês), type: text }
+      - { name: url, label: "Endereço do site (ex.: https://manusiqueira.com)", type: string }
+      - { name: botaoSobre, label: Texto do link para o sobre, type: string }
+      - { name: botaoSobreIngles, label: Texto do link para o sobre (inglês), type: string }
+      - { name: assuntoEmail, label: Assunto das mensagens do formulário, type: string }
+      - { name: formularioChaves, label: "Chaves do formulário (Web3Forms), uma por e-mail de destino", type: string, list: true }
+      - { name: instagram, label: Instagram (sem @), type: string }
+      - { name: assinatura, label: Assinatura no rodapé (leva ao Instagram), type: string }
+      - { name: assinaturaIngles, label: Assinatura no rodapé (inglês), type: string }
+      - name: cores
+        label: Paleta
+        type: object
+        list: true
+        fields:
+          - { name: nome, label: Nome, type: string }
+          - { name: fundo, label: "Cor de fundo (ex.: #F4D4D0)", type: string }
+          - { name: texto, label: Cor do texto, type: string }
+
+  - name: home
+    label: Abertura
+    type: file
+    path: content/home.json
+    format: json
+    fields:
+      - { name: tituloSelecionados, label: Título dos destaques, type: string }
+      - { name: tituloSelecionadosIngles, label: Título dos destaques (inglês), type: string }
+
+  - name: sobre
+    label: Sobre mim
+    type: file
+    path: content/sobre.json
+    format: json
+    fields:
+      - { name: titulo, label: Título, type: string }
+      - { name: tituloIngles, label: Título (inglês), type: string }
+      - { name: subtitulo, label: Subtítulo, type: string }
+      - { name: subtituloIngles, label: Subtítulo (inglês), type: string }
+      - { name: foto, label: Foto, type: image }
+      - { name: texto, label: Texto (português), type: text }
+      - { name: textoIngles, label: Texto (inglês), type: text }
+      - { name: servicos, label: O que eu faço, type: string, list: true }
+      - { name: servicosIngles, label: O que eu faço (inglês), type: string, list: true }
+
+  - name: bespoke
+    label: Página Bespoke
+    type: file
+    path: content/bespoke.json
+    format: json
+    fields:
+      - { name: titulo, label: Título, type: string }
+      - { name: subtitulo, label: Subtítulo, type: string }
+      - { name: subtituloIngles, label: Subtítulo (inglês), type: string }
+      - { name: itens, label: Itens, type: string, list: true }
+      - { name: itensIngles, label: Itens (inglês), type: string, list: true }
+      - { name: imagem, label: Imagem de banner (opcional), type: image }
+      - name: cor
+        label: Cor da página
+        type: select
+        options:
+          values: [creme, parede, nevoa, envelope, rosa, rosa-antigo, manteiga, salvia, oliva, cacau, citrico, pessego, mostarda, ameixa, menta, celeste, marinho, coral, ouro, caramelo, musgo, papel-rosa]
+
+  - name: zine
+    label: Zine
+    type: file
+    path: content/zine.json
+    format: json
+    fields:
+      - { name: titulo, label: Título, type: string }
+      - { name: texto, label: Texto, type: text }
+      - { name: textoIngles, label: Texto (inglês), type: text }
+      - { name: proporcao, label: "Proporção da página (altura ÷ largura, ex.: 1.3)", type: number }
+      - name: cor
+        label: Cor da página
+        type: select
+        options:
+          values: [creme, parede, nevoa, envelope, rosa, rosa-antigo, manteiga, salvia, oliva, cacau, citrico, pessego, mostarda, ameixa, menta, celeste, marinho, coral, ouro, caramelo, musgo, papel-rosa]
+      - { name: paginas, label: "Páginas, na ordem (1ª = capa)", type: image, list: true }
