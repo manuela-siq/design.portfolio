@@ -5,7 +5,7 @@
   "categoria": "superficie",
   "cor": "parede",
   "layout": "mosaico",
-  "destaque": false,
+  "destaque": true,
   "ordem": 200,
   "capa": "/images/projetos/estudos/04.jpg",
   "imagens": [
