@@ -146,6 +146,10 @@ ${base ? `<link rel="canonical" href="${esc(base + caminho.replace(/index\.html$
 <link rel="alternate" hreflang="pt-BR" href="${esc(base + file.replace(/index\.html$/, ''))}">
 <link rel="alternate" hreflang="en" href="${esc(base + 'en/' + file.replace(/index\.html$/, ''))}">` : ''}
 <link rel="icon" href="${raiz}assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="${raiz}assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="${raiz}assets/apple-touch-icon.png">
+<link rel="manifest" href="${raiz}assets/site.webmanifest">
+<meta name="theme-color" content="#7083C0">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,200..700&family=Instrument+Serif:ital@0;1&family=Jost:wght@300;400;500&display=swap">
