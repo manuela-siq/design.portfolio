@@ -1,6 +1,5 @@
 {
   "titulo": "Dia dos namorados",
-  "slug": "mh-studios-dia-dos-namorados",
   "cliente": "MHSTUDIOS",
   "ano": 2026,
   "categoria": "superficie",
@@ -8,17 +7,13 @@
   "layout": "grade",
   "destaque": false,
   "ordem": 80,
-  "resumo": "",
-  "texto": "",
   "capa": "/images/projetos/mh-studios-dia-dos-namorados/01.jpg",
   "imagens": [
-    "/images/projetos/mh-studios-dia-dos-namorados/01.jpg",
-    "/images/projetos/mh-studios-dia-dos-namorados/02.jpg",
     "/images/projetos/mh-studios-dia-dos-namorados/03.jpg",
-    "/images/projetos/mh-studios-dia-dos-namorados/04.jpg"
+    "/images/projetos/mh-studios-dia-dos-namorados/01.jpg",
+    "/images/projetos/mh-studios-dia-dos-namorados/04.jpg",
+    "/images/projetos/mh-studios-dia-dos-namorados/02.jpg"
   ],
-  "adobeUrl": "https://manusiqueira.myportfolio.com/dia-dos-namorados-mhstudios",
   "publicado": true,
-  "resumoIngles": "",
-  "textoIngles": ""
+  "adobeUrl": "https://manusiqueira.myportfolio.com/dia-dos-namorados-mhstudios"
 }
