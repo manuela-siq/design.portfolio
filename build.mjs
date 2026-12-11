@@ -195,10 +195,6 @@ for (const lang of ['pt', 'en']) {
   <h1 class="titulo-home">${t.titulo}</h1>
   <p class="chamada">${esc(L(site, 'chamada', lang))}</p>
 </section>
-<section class="selecionados">
-  <h2 class="fino centro">${esc(L(home, 'tituloSelecionados', lang))}</h2>
-  <div class="grade-cards grade-destaques">${destaques.map((p) => card(p, pre, raiz, 'envelope')).join('')}</div>
-</section>
 <section class="convites">
   ${convite(pre + 'trabalhos.html', t.trabalhos, t.trabalhosSub)}
   ${convite(pre + 'bespoke.html', 'Bespoke', t.areaBes)}

@@ -63,6 +63,10 @@ section, .proj-cabeca, .galeria { padding-inline: var(--m); }
 @media (max-width: 640px) { .chamada { white-space: normal; max-width: 30ch; } }
 
 .selecionados { padding-bottom: clamp(40px, 6vw, 80px); display: grid; gap: 26px; }
+/* abertura: só o título e os links, ocupando a tela */
+.pg-home main { min-height: calc(100vh - 140px); display: flex; flex-direction: column; justify-content: center; }
+.pg-home .hero { padding-bottom: clamp(48px, 9vh, 110px); }
+.pg-home .convites { margin-top: 0; }
 
 /* cards: capa + véu colorido com o título ao passar o mouse */
 .grade-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: clamp(14px, 2vw, 26px); padding-bottom: clamp(40px, 6vw, 80px); }
