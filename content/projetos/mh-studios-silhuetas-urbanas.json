@@ -1,6 +1,5 @@
 {
   "titulo": "Silhuetas Urbanas",
-  "slug": "mh-studios-silhuetas-urbanas",
   "cliente": "MHSTUDIOS",
   "ano": 2024,
   "categoria": "superficie",
@@ -8,24 +7,20 @@
   "layout": "coluna",
   "destaque": true,
   "ordem": 110,
-  "resumo": "",
-  "texto": "",
   "capa": "/images/projetos/mh-studios-silhuetas-urbanas/01.jpg",
   "imagens": [
-    "/images/projetos/mh-studios-silhuetas-urbanas/01.jpg",
     "/images/projetos/mh-studios-silhuetas-urbanas/02.jpg",
-    "/images/projetos/mh-studios-silhuetas-urbanas/03.jpg",
+    "/images/projetos/mh-studios-silhuetas-urbanas/01.jpg",
     "/images/projetos/mh-studios-silhuetas-urbanas/04.jpg",
-    "/images/projetos/mh-studios-silhuetas-urbanas/05.jpg",
+    "/images/projetos/mh-studios-silhuetas-urbanas/03.jpg",
     "/images/projetos/mh-studios-silhuetas-urbanas/06.jpg",
+    "/images/projetos/mh-studios-silhuetas-urbanas/09.jpg",
+    "/images/projetos/mh-studios-silhuetas-urbanas/05.jpg",
     "/images/projetos/mh-studios-silhuetas-urbanas/07.jpg",
     "/images/projetos/mh-studios-silhuetas-urbanas/08.jpg",
-    "/images/projetos/mh-studios-silhuetas-urbanas/09.jpg",
     "/images/projetos/mh-studios-silhuetas-urbanas/10.jpg",
     "/images/projetos/mh-studios-silhuetas-urbanas/11.jpg"
   ],
-  "adobeUrl": "https://manusiqueira.myportfolio.com/silhuetas-urbanas-mh-studios",
   "publicado": true,
-  "resumoIngles": "",
-  "textoIngles": ""
+  "adobeUrl": "https://manusiqueira.myportfolio.com/silhuetas-urbanas-mh-studios"
 }
