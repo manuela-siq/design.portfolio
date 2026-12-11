@@ -5,7 +5,7 @@
   "categoria": "bespoke",
   "cor": "ameixa",
   "layout": "mosaico",
-  "destaque": false,
+  "destaque": true,
   "ordem": 210,
   "capa": "/images/projetos/wedding-vm/04.jpg",
   "imagens": [
