@@ -1,6 +1,5 @@
 {
   "titulo": "Coleção 2025",
-  "slug": "hering-2025",
   "cliente": "Hering",
   "ano": 2025,
   "categoria": "superficie",
@@ -8,22 +7,18 @@
   "layout": "mosaico",
   "destaque": true,
   "ordem": 50,
-  "resumo": "",
-  "texto": "",
-  "capa": "/images/projetos/hering-2025/02.jpg",
+  "capa": "/images/projetos/hering-2025/06.jpg",
   "imagens": [
+    "/images/projetos/hering-2025/06.jpg",
+    "/images/projetos/hering-2025/07.jpg",
+    "/images/projetos/hering-2025/08.jpg",
     "/images/projetos/hering-2025/01.jpg",
     "/images/projetos/hering-2025/02.jpg",
     "/images/projetos/hering-2025/03.jpg",
     "/images/projetos/hering-2025/04.jpg",
     "/images/projetos/hering-2025/05.jpg",
-    "/images/projetos/hering-2025/06.jpg",
-    "/images/projetos/hering-2025/07.jpg",
-    "/images/projetos/hering-2025/08.jpg",
     "/images/projetos/hering-2025/09.jpg"
   ],
-  "adobeUrl": "https://manusiqueira.myportfolio.com/hering-2025",
   "publicado": true,
-  "resumoIngles": "",
-  "textoIngles": ""
+  "adobeUrl": "https://manusiqueira.myportfolio.com/hering-2025"
 }
