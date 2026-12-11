@@ -168,3 +168,26 @@ content:
         options:
           values: [creme, parede, nevoa, envelope, rosa, rosa-antigo, manteiga, salvia, oliva, cacau, citrico, pessego, mostarda, ameixa, menta, celeste, marinho, coral, ouro, caramelo, musgo, papel-rosa]
       - { name: paginas, label: "Páginas, na ordem (1ª = capa)", type: image, list: true }
+      
+  - name: ordem
+    label: Ordem dos projetos
+    type: file
+    path: content/ordem.json
+    format: json
+    fields:
+      - name: trabalhos
+        label: "Trabalhos (arraste para mudar a ordem)"
+        type: reference
+        list: true
+        options:
+          collection: projetos
+          value: "{path}"
+          label: "{titulo} · {cliente} {ano}"
+      - name: bespoke
+        label: "Bespoke (arraste para mudar a ordem)"
+        type: reference
+        list: true
+        options:
+          collection: projetos
+          value: "{path}"
+          label: "{titulo} · {cliente} {ano}"
