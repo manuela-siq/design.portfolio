@@ -1,6 +1,5 @@
 {
   "titulo": "Dia das mães",
-  "slug": "mh-studios-dia-das-maes",
   "cliente": "MHSTUDIOS",
   "ano": 2026,
   "categoria": "superficie",
@@ -8,17 +7,13 @@
   "layout": "grade",
   "destaque": false,
   "ordem": 70,
-  "resumo": "",
-  "texto": "",
-  "capa": "/images/projetos/mh-studios-dia-das-maes/01.jpg",
+  "capa": "/images/projetos/mh-studios-dia-das-maes/02.jpg",
   "imagens": [
-    "/images/projetos/mh-studios-dia-das-maes/01.jpg",
     "/images/projetos/mh-studios-dia-das-maes/02.jpg",
-    "/images/projetos/mh-studios-dia-das-maes/03.jpg",
-    "/images/projetos/mh-studios-dia-das-maes/04.jpg"
+    "/images/projetos/mh-studios-dia-das-maes/04.jpg",
+    "/images/projetos/mh-studios-dia-das-maes/01.jpg",
+    "/images/projetos/mh-studios-dia-das-maes/03.jpg"
   ],
-  "adobeUrl": "https://manusiqueira.myportfolio.com/dia-das-maes-mhstudios",
   "publicado": true,
-  "resumoIngles": "",
-  "textoIngles": ""
+  "adobeUrl": "https://manusiqueira.myportfolio.com/dia-das-maes-mhstudios"
 }
