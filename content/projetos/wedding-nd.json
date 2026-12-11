@@ -1,6 +1,5 @@
 {
   "titulo": "Wedding N&D",
-  "slug": "wedding-nd",
   "cliente": "Casamento",
   "ano": 2026,
   "categoria": "bespoke",
@@ -8,19 +7,15 @@
   "layout": "grade",
   "destaque": false,
   "ordem": 230,
-  "resumo": "",
-  "texto": "",
   "capa": "/images/projetos/wedding-nd/01.jpg",
   "imagens": [
     "/images/projetos/wedding-nd/01.jpg",
-    "/images/projetos/wedding-nd/02.jpg",
-    "/images/projetos/wedding-nd/03.jpg",
-    "/images/projetos/wedding-nd/04.jpg",
     "/images/projetos/wedding-nd/05.jpg",
-    "/images/projetos/wedding-nd/06.jpg"
+    "/images/projetos/wedding-nd/02.jpg",
+    "/images/projetos/wedding-nd/06.jpg",
+    "/images/projetos/wedding-nd/03.jpg",
+    "/images/projetos/wedding-nd/04.jpg"
   ],
-  "adobeUrl": "https://manusiqueira.myportfolio.com/wedding-nd",
   "publicado": true,
-  "resumoIngles": "",
-  "textoIngles": ""
+  "adobeUrl": "https://manusiqueira.myportfolio.com/wedding-nd"
 }
