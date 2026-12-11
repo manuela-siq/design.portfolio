@@ -1,6 +1,5 @@
 {
   "titulo": "Estudos",
-  "slug": "estudos",
   "cliente": "Esboços",
   "ano": 2020,
   "categoria": "superficie",
@@ -8,21 +7,17 @@
   "layout": "mosaico",
   "destaque": false,
   "ordem": 200,
-  "resumo": "",
-  "texto": "",
-  "capa": "/images/projetos/estudos/05.jpg",
+  "capa": "/images/projetos/estudos/04.jpg",
   "imagens": [
-    "/images/projetos/estudos/01.jpg",
-    "/images/projetos/estudos/02.jpg",
-    "/images/projetos/estudos/03.jpg",
     "/images/projetos/estudos/04.jpg",
-    "/images/projetos/estudos/05.jpg",
+    "/images/projetos/estudos/08.jpg",
+    "/images/projetos/estudos/02.jpg",
+    "/images/projetos/estudos/01.jpg",
     "/images/projetos/estudos/06.jpg",
-    "/images/projetos/estudos/07.jpg",
-    "/images/projetos/estudos/08.jpg"
+    "/images/projetos/estudos/03.jpg",
+    "/images/projetos/estudos/05.jpg",
+    "/images/projetos/estudos/07.jpg"
   ],
-  "adobeUrl": "https://manusiqueira.myportfolio.com/estudos",
   "publicado": true,
-  "resumoIngles": "",
-  "textoIngles": ""
+  "adobeUrl": "https://manusiqueira.myportfolio.com/estudos"
 }
