@@ -1,11 +1,21 @@
 {
   "nome": "Manuela Siqueira",
-  "descricao": "Designer e ilustradora em São Paulo. Design de superfície, estampas, produto e papelaria sob medida.",
-  "url": "",
   "chamada": "Design de superfície, ilustração e papelaria sob medida",
+  "chamadaIngles": "Surface design, illustration and bespoke stationery",
+  "tagline": "design de superfície & ilustração — são paulo, brasil",
+  "taglineIngles": "surface design & illustration — são paulo, brazil",
+  "descricao": "Designer e ilustradora em São Paulo. Design de superfície, estampas, produto e papelaria sob medida.",
+  "descricaoIngles": "Designer and illustrator based in São Paulo. Surface design, prints, products and bespoke stationery.",
   "botaoSobre": "conheça mais",
+  "botaoSobreIngles": "read more",
   "assuntoEmail": "Nova mensagem pelo site",
+  "formularioChaves": [
+    "65b58528-5ede-41f1-a06d-807c0870a69d",
+    "65b58528-5ede-41f1-a06d-807c0870a69d"
+  ],
   "instagram": "estudio.gialla",
+  "assinatura": "conheça o estúdio Gialla por Manuela Siqueira",
+  "assinaturaIngles": "discover estúdio Gialla by Manuela Siqueira",
   "cores": [
     {
       "nome": "creme",
@@ -117,13 +127,5 @@
       "fundo": "#D4B7C1",
       "texto": "#7A5666"
     }
-  ],
-  "chamadaIngles": "Surface design, illustration and bespoke stationery",
-  "tagline": "design de superfície & ilustração — são paulo, brasil",
-  "taglineIngles": "surface design & illustration — são paulo, brazil",
-  "descricaoIngles": "Designer and illustrator based in São Paulo. Surface design, prints, products and bespoke stationery.",
-  "botaoSobreIngles": "read more",
-  "formularioChaves": [],
-  "assinatura": "conheça o estúdio Gialla por Manuela Siqueira",
-  "assinaturaIngles": "discover estúdio Gialla by Manuela Siqueira"
+  ]
 }
