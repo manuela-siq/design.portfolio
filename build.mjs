@@ -5,15 +5,21 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname);
-const C = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'content', f), 'utf8'));
+// lê um arquivo de conteúdo; se ele não existir ou estiver com erro, avisa e segue com o padrão
+const C = (f, padrao = {}) => {
+  try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'content', f), 'utf8')); }
+  catch (e) { console.warn(`! não consegui ler content/${f} (${e.code || e.message}) — usando valores padrão`); return padrao; }
+};
 const OUT = path.join(ROOT, 'dist');
 fs.rmSync(OUT, { recursive: true, force: true });
 
 const site = C('site.json');
-const home = C('home.json');
-const sobre = C('sobre.json');
-const bespoke = C('bespoke.json');
-const zine = C('zine.json');
+const home = C('home.json', { tituloSelecionados: 'trabalhos selecionados' });
+const sobre = C('sobre.json', { titulo: 'Sobre mim', texto: '', servicos: [] });
+const bespoke = C('bespoke.json', { titulo: 'Bespoke', subtitulo: 'projetos sob medida', itens: [], cor: 'citrico' });
+// o zine só aparece no site se existir o arquivo content/zine.json (e ele não estiver marcado como oculto)
+const zineAtivo = fs.existsSync(path.join(ROOT, 'content', 'zine.json'));
+const zine = zineAtivo ? C('zine.json') : {};
 const projetos = fs.readdirSync(path.join(ROOT, 'content/projetos'))
   .filter((f) => f.endsWith('.json'))
   .map((f) => ({ slug: f.replace(/\.json$/, ''), ...C('projetos/' + f) }))
@@ -110,8 +116,9 @@ function card(p, pre, raiz, fundoPagina) {
 }
 
 // ---------- molde de página ----------
-const PAGINAS = ['trabalhos.html', 'bespoke.html', 'zine.html', 'sobre.html', 'contato.html'];
-const ATIVOS = ['trabalhos', 'bespoke', 'zine', 'sobre', 'contato'];
+const MENU = [['trabalhos.html', 'trabalhos', 0], ['bespoke.html', 'bespoke', 1], ['zine.html', 'zine', 2], ['sobre.html', 'sobre', 3], ['contato.html', 'contato', 4]]
+  .filter(([, k]) => k !== 'zine' || (zineAtivo && zine.publicado !== false));
+const PAGINAS = MENU.map((m) => m[0]);
 
 function page(lang, { file, title, desc, body, ativo = '', tema = 'creme', classe = '', og = '' }) {
   const t = T[lang];
@@ -150,7 +157,7 @@ ${base ? `<link rel="canonical" href="${esc(base + caminho.replace(/index\.html$
   <button class="menu-btn" aria-expanded="false" aria-controls="nav" data-abrir="${t.menu}" data-fechar="${t.fechar}">${t.menu}</button>
   <nav id="nav" class="nav">
     <a class="inicio" href="${pre}index.html"${classe.includes('pg-home') ? ' aria-current="page"' : ''}>${t.titulo}</a>
-    ${PAGINAS.map((h, i) => `<a href="${pre}${h}"${ATIVOS[i] === ativo ? ' aria-current="page"' : ''}>${t.nav[i]}</a>`).join('')}
+    ${MENU.map(([h, k, i]) => `<a href="${pre}${h}"${k === ativo ? ' aria-current="page"' : ''}>${t.nav[i]}</a>`).join('')}
   </nav>
   <a class="lingua" href="${outro}" hreflang="${lang === 'en' ? 'pt-BR' : 'en'}" title="${t.outraLinguaNome}" aria-label="${t.outraLinguaNome}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg>${t.outraLingua}</a>
 </header>
@@ -198,7 +205,7 @@ for (const lang of ['pt', 'en']) {
 <section class="convites">
   ${convite(pre + 'trabalhos.html', t.trabalhos, t.trabalhosSub)}
   ${convite(pre + 'bespoke.html', 'Bespoke', t.areaBes)}
-  ${convite(pre + 'zine.html', 'Zine', t.zineSub)}
+  ${PAGINAS.includes('zine.html') ? convite(pre + 'zine.html', zine.titulo || 'Zine', t.zineSub) : ''}
 </section>`,
   });
 
@@ -224,6 +231,7 @@ ${bespoke.imagem ? `<section class="banner-img"><img src="${esc(asset(bespoke.im
   });
 
   // zine
+  if (PAGINAS.includes('zine.html')) {
   const zinePaginas = zine.paginas?.length ? zine.paginas : Array.from({ length: 10 }, () => '');
   pg({
     file: 'zine.html', title: zine.titulo, ativo: 'zine', classe: 'pg-zine', tema: zine.cor, desc: L(zine, 'texto', lang),
@@ -238,6 +246,8 @@ ${cabeca(zine.titulo, L(zine, 'texto', lang))}
   <p class="livro-pos" hidden data-capa="" data-contra="" data-pags="" data-pag=""></p>
 </section>`,
   });
+
+  }
 
   // sobre
   pg({
