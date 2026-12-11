@@ -1,6 +1,5 @@
 {
   "titulo": "Wedding C&T",
-  "slug": "wedding-ct",
   "cliente": "Casamento",
   "ano": 2025,
   "categoria": "bespoke",
@@ -8,21 +7,17 @@
   "layout": "grade",
   "destaque": false,
   "ordem": 250,
-  "resumo": "",
-  "texto": "",
   "capa": "/images/projetos/wedding-ct/01.jpg",
   "imagens": [
     "/images/projetos/wedding-ct/01.jpg",
-    "/images/projetos/wedding-ct/02.jpg",
-    "/images/projetos/wedding-ct/03.jpg",
-    "/images/projetos/wedding-ct/04.jpg",
-    "/images/projetos/wedding-ct/05.jpg",
-    "/images/projetos/wedding-ct/06.jpg",
     "/images/projetos/wedding-ct/07.jpg",
-    "/images/projetos/wedding-ct/08.jpg"
+    "/images/projetos/wedding-ct/02.jpg",
+    "/images/projetos/wedding-ct/04.jpg",
+    "/images/projetos/wedding-ct/03.jpg",
+    "/images/projetos/wedding-ct/06.jpg",
+    "/images/projetos/wedding-ct/05.jpg",
+    "/images/1f9c9d2e-622d-4b8f-9812-a402bb7dc2b2_rw_1920.jpg"
   ],
-  "adobeUrl": "https://manusiqueira.myportfolio.com/wedding-ct",
   "publicado": true,
-  "resumoIngles": "",
-  "textoIngles": ""
+  "adobeUrl": "https://manusiqueira.myportfolio.com/wedding-ct"
 }
